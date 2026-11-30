@@ -1,0 +1,28 @@
+﻿# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# FAISS Vector Database
+faiss_index/
+
+# Uploaded Documents
+data/uploaded_documents/*
+!data/uploaded_documents/.gitkeep
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
